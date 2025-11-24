@@ -128,7 +128,7 @@ chanfile  = fullfile(parentdir,'code','brainvision_32chan_locs.ced'); %Full path
 binfile   = fullfile(parentdir,'code','bins_viewing_condition.txt'); %Full path to the bin file, required for task-based analyses; remove this line for resting-state analysis
 filetype  = '.vhdr'; %File extension of the eeg data type. If you are not using a BIDS-approved data format (i.e. European Data Format (.edf), BrainVision Core Data Format (.vhdr), MATLAB toolbox EEGLAB (.set), or Biosemi (.bdf)), you must edit Step 3 of APPLESEED_setup() to import your data via the appropriate EEGLAB import plugin.
 
-
+%{
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %                                                             %
 %                                                             %
@@ -184,8 +184,7 @@ filetype  = '.vhdr'; %File extension of the eeg data type. If you are not using 
 		return;
 
 	end %if y/n	
-
-
+%}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

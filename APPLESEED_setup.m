@@ -218,7 +218,7 @@ function outdir = APPLESEED_setup(filenamebase, parentdir, chanfile, varargin)
 				A=readlocs(chanfile);
 				[~,refindex]=sortrows(horzcat([A.radius]',abs([A.theta])'), [1,2]);
 				refindex=refindex(1);
-				warning(['You did not specify a channel for importing BIOSEMI data. Channel', A(refindex).label,' was selected for you.']);
+				warning(['You did not specify a channel for importing BIOSEMI data. Channel', A(refindex).labels,' was selected for you.']);
 			end
 			
 			EEG = pop_biosig(fullfile(inputdir, [filenamebase,p.filetype]), 'ref',refindex);

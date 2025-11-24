@@ -1,0 +1,16 @@
+# OS generated files
+.DS_Store
+._*
+
+# Large Data Files
+*.bdf
+*.set
+*.fdt
+*.nii
+*.nii.gz
+*.gii
+*.mgh
+*.mgz
+
+# MATLAB generated files
+*.asv
