@@ -1,0 +1,6 @@
+[submodule "ds006777"]
+	path = ds006777
+	url = https://github.com/OpenNeuroDatasets/ds006777.git
+[submodule "APPLESEED_Example_Dataset"]
+	path = APPLESEED_Example_Dataset
+	url = https://github.com/OpenNeuroDatasets/ds003710.git
